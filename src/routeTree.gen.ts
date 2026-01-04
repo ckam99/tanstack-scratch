@@ -8,9 +8,9 @@
 // You should NOT make any changes in this file as it will be overwritten.
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
-import { Route as rootRouteImport } from './routes/__root'
-import { Route as ContactRouteImport } from './routes/contact'
-import { Route as IndexRouteImport } from './routes/index'
+import { Route as rootRouteImport } from './app/routes/__root'
+import { Route as ContactRouteImport } from './app/routes/contact'
+import { Route as IndexRouteImport } from './app/routes/index'
 
 const ContactRoute = ContactRouteImport.update({
   id: '/contact',

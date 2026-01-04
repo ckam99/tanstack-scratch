@@ -11,7 +11,13 @@ export default defineConfig({
   },
   plugins: [
     tsConfigPaths(),
-    tanstackStart(),
+    tanstackStart({
+      srcDirectory: 'src',
+      router:{
+        routesDirectory:  "app/routes",
+        generatedRouteTree: 'routeTree.gen.ts',
+      },
+    }),
     // react's vite plugin must come after start's vite plugin
     viteReact(),
     tailwindcss()
